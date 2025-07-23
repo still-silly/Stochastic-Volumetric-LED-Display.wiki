@@ -35,4 +35,6 @@ Available commands:
   post-process    re-run post processing on an position file
 ```
 
-To get started, you should have already flashed the microcontroller, and connected it via WiFi or serial to your system. You will probably want to test the connection speed with `cargo run 
+To get started, you should have already flashed the microcontroller, and connected it via WiFi or serial to your system. You will probably want to test the connection speed with `svled speedtest`. You should be getting around 400 LEDs per second per serial controller. If you aren't, make sure you have all controller paths specified in `serial-port-paths` (and consider using the paths in `/dev/serial/by-id/` to preserve order) and set `use_queue` to true, or consider increasing `queue_size`. And if you are using UDP, expect significantly lower speeds.
+
+Once you have confirmed the connection works, you should set up your cameras. Depending on your configuration, there is a couple of ways you can have these setup. The easiest option is to have two webcams, each perpendicular from each other, both pointing at the container. TODO: Finish  
