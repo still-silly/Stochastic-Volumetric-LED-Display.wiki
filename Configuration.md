@@ -73,6 +73,7 @@ hsv_green_override = []
 hsv_blue_override = []
 
 [advanced.transform]
+adjust_after_scan = false                     # Auto apply transforms after scan is complete, in addition to post processing
 crop_override = []                            # Automatically use specified crop, formatted in [x_lower, y_lower, x_upper, y_upper]
 x_perspect_distort_adjust = 0                 # Adjust for perspective distortion on the X axis, where the max distortion will be offset by the specified amount to make the resulting positions more orthographic
 y_perspect_distort_adjust = 0
@@ -88,6 +89,8 @@ no_controller = false                         # Don't check if the controller is
 
 ### Notes
 
+To apply any transforms, use the `adjust-perspective` command, or enable `adjust_after_scan` to apply them after a scan completes.  
+
 When using `use_queue`, you can get a massive performance boost at when using multiple controllers (as one thread is spawned per controller) at the cost of potential accuracy if the queue length is set too high. Commands will be sent to their appropriate queue, while the thread assigned to that queue will drain it and send it out to the controller.
 
 `queue_length` shouldn't be too high, as the higher it is, the more inaccuracy in the display you will get.
@@ -96,4 +99,4 @@ When using `use_queue`, you can get a massive performance boost at when using mu
 
 `capture_frames` can be decreased to improve scanning performance, but if it is too low, and your camera has a high enough frame rate, you may get completely scrambled and useless data.
 
-`x(yz)_perspect_distort_adjust` is only really useful when using a very large amount of LEDs. It should be used in conjunction with `TODO` to prevent the LEDs becoming very squished.
+`x(yz)_perspect_distort_adjust` is only really useful when using a very large amount of LEDs. It should be used in conjunction with `x(yz)_stretch_adjust` to prevent the LEDs becoming very squished.
