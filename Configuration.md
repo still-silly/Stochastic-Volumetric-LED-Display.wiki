@@ -77,6 +77,9 @@ crop_override = []                            # Automatically use specified crop
 x_perspect_distort_adjust = 0                 # Adjust for perspective distortion on the X axis, where the max distortion will be offset by the specified amount to make the resulting positions more orthographic
 y_perspect_distort_adjust = 0
 z_perspect_distort_adjust = 0
+x_stretch_adjust = 0                          # Stretch the LEDs position on a specified axis by n units
+y_stretch_adjust = 0
+z_stretch_adjust = 0
 
 [advanced.misc]
 print_send_back = false                       # Print the command the controller received, must be specified in the ESPs code aswell. Only useful for debugging
