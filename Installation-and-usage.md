@@ -1,9 +1,11 @@
 # Installation and Usage
 
 ## Installation
-In order to install, you can either download from the releases (TODO) or build it from source.  
+In order to install, you can either download from the releases (TODO), [actions](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions) or build it from source.  
 
 ## Building from source
+Please note that if you have a Debian based system (Raspbian included), MacOS system, or Windows, you probably don't want to deal with getting OpenCV properly installed and working, as it either involves building from source (Debian based), installing many disk heavy tools (MacOS), or just being a bit of a environment nightmare (Windows).  
+
 In order to build from source, you need to have the OpenCV system library installed. See [here](https://github.com/twistedfall/opencv-rust/blob/master/INSTALL.md) to do so. Once you have the library installed, you can install the program with `cargo install svled` or by cloning the repository and running `cargo install --path .`, and then call the program with `svled`.  
 
 ## Downloading from releases
