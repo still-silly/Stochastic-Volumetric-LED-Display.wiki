@@ -3,6 +3,8 @@
 ## Installation
 In order to install, you can either download from the releases (TODO), [actions](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions) or build it from source.  
 
+Please note that the releases are statically linked to OpenCV, and shouldn't need OpenCV to be installed.  
+
 To get the most recent build, use one of the following links, select the most recent successful build (green checkmark), and download the artifact:
 
  - [Linux x86_64](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-linux.yml)
