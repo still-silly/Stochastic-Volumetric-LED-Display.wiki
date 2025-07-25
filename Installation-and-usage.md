@@ -3,6 +3,14 @@
 ## Installation
 In order to install, you can either download from the releases (TODO), [actions](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions) or build it from source.  
 
+To get the most recent build, use one of the following links, select the most recent successful build (green checkmark), and download the artifact:
+
+ - [Linux x86_64](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-linux.yml)
+ - [Raspberry Pi armv7](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-raspbian.yml)
+ - [MacOS x86_64](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-macos.yml)
+ - [MacOS arm64](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-macos-apple-silicon.yml)
+ - [Windows x86_64](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions/workflows/rust-windows.yml)
+
 ## Building from source
 Please note that if you have a Debian based system (Raspbian included), MacOS system, or Windows, you probably don't want to deal with getting OpenCV properly installed and working, as it either involves building from source (Debian based), installing many disk heavy tools (MacOS), or just being a bit of a environment nightmare (Windows).  
 
