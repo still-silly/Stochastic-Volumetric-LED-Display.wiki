@@ -3,7 +3,7 @@
 ## Installation
 In order to install, you can either download from the releases (TODO), [actions](https://github.com/timothyhay256/Stochastic-Volumetric-LED-Display/actions) or build it from source.  
 
-Please note that the releases are statically linked to OpenCV, and shouldn't need OpenCV to be installed.  
+Please note that the only release that is statically linked to OpenCV currently is the Linux build, and shouldn't need OpenCV to be installed. The rest of the builds are dynamically linked as of now, and I would thus recommend compiling from source on other platforms.   
 
 To get the most recent build, use one of the following links, select the most recent successful build (green checkmark), and download the artifact:
 
