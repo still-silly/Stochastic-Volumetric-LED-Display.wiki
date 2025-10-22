@@ -6,7 +6,7 @@ By default, the  program will attempt to read from `svled.toml` within the local
 
 These options are **required** to be set.
 
-```
+```toml
 num_led = 2000                                # Number of LEDS TOTAL, not per strip.
 num_strips = 40                               # Number of strips
 
@@ -48,7 +48,7 @@ scale = 0.0008                                # Position scale
 ### Advanced options
 
 These should be enough to get started. However, if you need more advanced options, there are many more optional options:
-```
+```toml
 [advanced.communication]
 serial_read_timeout = 5                       # Timeout for reading back confirmation from the controller         
 udp_read_timeout = 100                        # Timeout for using UDP
