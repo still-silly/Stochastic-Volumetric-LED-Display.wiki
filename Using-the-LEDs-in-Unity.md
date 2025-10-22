@@ -6,12 +6,13 @@
 If you want to run more than one individual container at once, there are a couple of things that you need to do. 
  - **Configure Unity**: Open Unity and find the GameObject named "Container 1", and duplicate it and move it away from the original GameObject. In the new GameObject, go to the child "LEDHold">"LED" and change the connection port in the inspector to currentPort+1. Additionally, go to the child "Spawner" and change the connection port to the same port you set previously. Do this for each additional container that you wish to create, just ensure that there are no ports that two containers share.
  - **Configure the script**: In the script, simply add another item to each variable that is applicable. For example, this would be valid for using just 2 containers:  
- `total_containers = 2`  
-`UDP_IP = "127.0.0.1"`  
-`UDP_PORTS = [5001, 5002]`  
-`SERIAL_PORTS = ["/dev/ttyUSB0", "/dev/ttyUSB1"]`     
-`SERIAL_BAUDRATE = 921600`  
-`POSITION_FILES = ["ledPosContainerOne.json", "ledPosContainerTwo.json"]`  
-
+```toml
+total_containers = 2  
+UDP_IP = "127.0.0.1"  
+UDP_PORTS = [5001, 5002]  
+SERIAL_PORTS = ["/dev/ttyUSB0", "/dev/ttyUSB1"]     
+SERIAL_BAUDRATE = 921600
+POSITION_FILES = ["ledPosContainerOne.json", "ledPosContainerTwo.json"]
+```
 And now simply run the project and script again, and there should be multiple containers.
 ## Notes
