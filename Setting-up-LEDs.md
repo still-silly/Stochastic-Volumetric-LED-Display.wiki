@@ -5,10 +5,10 @@ Anything that the FastLED library supports will work fine, although WS2811 and f
 If you want to use features such as the built-in web server, stored animations, buffered command receiver or the ability to send gyroscope data, you will need to use an ESP32, since these all take advantage of the dual cores. If you just want to push commands to the LEDs from a seperate machine, an ESP8266 does fine (or any PIO compatible microcontroller), although it can only achieve up to 250 FPS on serial.  
 Depending on what configuration you are using, you will want to flash a different script to the ESP you are using.  
 ### Available scripts (located in esp_code/script_name/src/main.cpp)
- - **`esp_main`** - All features configurable via `DEFINE` declarations. You should probably use this. **Currently won't take advantage of dual core. Don't use for speed. This will be removed when it does.**   
+ - **`receive_esp_serial_parallel_async`** - Receive commands via serial using a buffer on one core, and listener on the other. Only works on dual core controllers, such as the ESP32. **You should probably use this if you have a dual core device**
+ - **`esp_main`** - All features configurable via `DEFINE` declarations. **Currently won't take advantage of dual core. If you have a dual core device, please use receive_esp_serial_parallel_async. This will be removed when it does.**   
  - **`read_vled_esp32`** - Read vled binary data that can store animations.  
- - **`receive_esp_serial`** - Receive commands via serial. Either dual core or single core.  
- - **`receive_esp_serial_parallel_async`** - Receive commands via serial using a buffer on one core, and listener on the other. Only works on dual core controllers, such as the ESP32.  
+ - **`receive_esp_serial`** - Receive commands via serial. Single core only.    
  - **`receive_esp8266_udp_parallel`** - Receive commands via UDP. (Much lower FPS than serial, and lots of packet loss.)  
  - **`esp_receive_serial_send_gyro`** - This is what is used in some demos. It receives commands via serial, and sends gyroscope data from a MPU6050 to a target IP address.  
  - **`webserver_jar_esp32`** - This is what is used in the demo video with the jars. It runs a web server that lets you play various stored animations, lets you change the running animation with a builtin touch pin, has support for reacting to a microphone, and has a mode to accept commands over serial while sending gyroscope data. This can be fairly easily modified to whatever you need/want it to.
